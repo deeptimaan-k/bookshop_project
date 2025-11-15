@@ -1,0 +1,23 @@
+[
+  {
+    "isbn": "9780143128540",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "reviews": {
+      "alice": "A timeless classic.",
+      "bob": "Inspiring."
+    }
+  },
+  {
+    "isbn": "9780062315007",
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "reviews": {}
+  },
+  {
+    "isbn": "9780307271037",
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "reviews": {}
+  }
+]
